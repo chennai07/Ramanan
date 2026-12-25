@@ -936,6 +936,10 @@ body{margin:0}
 .totop:focus-visible{outline:2px solid #C4B0B0;outline-offset:3px}
 @media (max-width:767.98px){.totop{width:3rem;height:3rem}}
 @media (prefers-reduced-motion:reduce){.totop,.totop svg.ar{transition:opacity .2s ease,visibility 0s linear .2s}}
+.contact-bar{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);z-index:90;display:inline-flex;align-items:center;gap:.65rem;padding:.65rem 1.25rem;border-radius:999px;background:rgba(31,28,28,.9);color:#E8E4E0;border:1px solid rgba(232,228,224,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:.875rem;font-weight:500;letter-spacing:.01em;text-decoration:none;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform .2s ease,background-color .2s ease,border-color .2s ease}
+.contact-bar__dot{width:.5rem;height:.5rem;border-radius:50%;background:#D6B26E;flex-shrink:0}
+.contact-bar:hover{transform:translateX(-50%) translateY(-2px);background:rgba(31,28,28,.98);border-color:rgba(214,178,110,.55)}
+.contact-bar:focus-visible{outline:2px solid #D6B26E;outline-offset:3px}
 </style>
 <script>try{if(localStorage.getItem('rishi-mode')==='dark'){document.documentElement.dataset.mode='dark';document.querySelector('meta[name=theme-color]')}}catch(e){}</script>
 <script>
@@ -3096,6 +3100,10 @@ try {
 })();
 </script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"a91e1751439a4fcdb187f7bf0a43bb65","r":1,"spa":2}' crossorigin="anonymous"></script>
+<a href="#contact-footer" class="contact-bar" data-contact aria-label="Contact Ramanan">
+  <span class="contact-bar__dot" aria-hidden="true"></span>
+  <span>Get in touch &rarr; Contact</span>
+</a>
 </body>
 
 <!-- Mirrored from https://therishithakor.com/ by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 10:35:03 GMT -->
