@@ -1016,7 +1016,7 @@ window.__modest=weak||coarse;window.__slowNet=slow;})();
         <li><button data-door="2"><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">Data &amp; Reporting</span></button></li>
         <li><button data-door="3"><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">Certifications</span></button></li>
         <li><button data-go="about"><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">Professional Profile</span></button></li>
-        <li><button data-contact><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">Contact</span></button></li>
+        <li><button data-go="contact-footer"><span data-h="y 0 -2|o .8 1" data-hs="320 22" data-ht="button">Contact</span></button></li>
       </ul>
     </nav>
     <div class="hdr__right">
@@ -1621,7 +1621,7 @@ function closeLayer(el, after){
   setTimeout(() => { el.hidden = true; el.classList.remove('closing'); startScroll(); after?.(); }, 460);
 }
 // nav menu
-const NAV = [['Home','home'],['Capital Markets',0],['Banking Operations',1],['Data & Reporting',2],['Certifications',3],['Professional Profile','about'],['Contact',null]];
+const NAV = [['Home','home'],['Capital Markets',0],['Banking Operations',1],['Data & Reporting',2],['Certifications',3],['Professional Profile','about'],['Contact','contact-footer']];
 const navm = $('#navm');
 $('#navList').innerHTML = NAV.map(([l, id], i) =>
   `<li><button class="navm__item" style="--d:${i * 45 + 80}ms" data-i="${i}"><small>0${i + 1}</small><span>${l}</span></button></li>`).join('');
